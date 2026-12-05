@@ -1,0 +1,25 @@
+# Trips the tracker watches. Edit this file on GitHub to add or change trips.
+#
+# id:            short name with no spaces, used in the saved price history
+# from:          departure airports (searched together in one request)
+# to:            destination airport code
+# depart_date:   YYYY-MM-DD
+# return_date:   YYYY-MM-DD, or delete the line for a one-way trip
+# travelers:     number of adults
+# target_price_per_person:  optional; alerts fire below this (added in stage 3)
+# outbound_times / return_times: optional hour windows, 24-hour clock.
+#   "D1,D2"        = departure between D1:00 and D2:59
+#   "D1,D2,A1,A2"  = departure window, then arrival window
+#   "0,23" means any time.
+
+trips:
+  - id: charleston-2027-01-07
+    name: Charleston day trip
+    from: [TPA, PIE]
+    to: CHS
+    depart_date: 2027-01-07
+    return_date: 2027-01-07
+    travelers: 2
+    target_price_per_person:
+    outbound_times: "0,23,6,9"   # land in Charleston 6–9 AM
+    return_times: "18,23"        # leave Charleston 6 PM or later
